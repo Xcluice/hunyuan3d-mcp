@@ -1,0 +1,15 @@
+fastmcp>=2.0.0
+uvicorn>=0.30.0
+starlette>=0.38.0
+pillow>=10.0.0
+rembg>=2.0.59
+onnxruntime-gpu
+trimesh>=4.4.0
+diffusers>=0.30.0
+accelerate>=0.33.0
+transformers>=4.44.0
+safetensors
+pymeshlab
+pygltflib
+einops
+omegaconf
